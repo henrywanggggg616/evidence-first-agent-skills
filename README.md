@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35714543/README.md)
 # Evidence-first Agent Skills
 
 When an agent challenges a user's assumption, does it check its own claims with the same care?
