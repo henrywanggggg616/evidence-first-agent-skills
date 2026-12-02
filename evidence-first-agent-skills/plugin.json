@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "evidence-first-agent-skills",
+  "displayName": "Evidence-first Agent Skills",
+  "version": "1.0.0-beta.1",
+  "description": "One always-on rule and four on-demand skills for bounded loops, independent review, evidence-based research and agent architecture.",
+  "suggestedPrompts": [
+    "Review my latest change against its acceptance criteria and give a PASS, FAIL or UNCERTAIN verdict",
+    "Separate the facts, assumptions and unknowns in the claim I am about to paste",
+    "Design the simplest reliable architecture for an AI agent I want to build"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "agent-harness",
+    "rules",
+    "skills",
+    "evidence",
+    "review",
+    "gemini-4-neon"
+  ]
+}
